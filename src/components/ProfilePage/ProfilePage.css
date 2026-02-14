@@ -1,0 +1,232 @@
+.profile-page {
+  padding: 18px;
+  max-width: 1000px;
+  margin: 18px auto;
+}
+
+/* Make header and hero full-bleed while keeping inner content centered */
+.site-header,
+.hero {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  box-sizing: border-box;
+}
+
+.profile-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar {
+  border-radius: 50%;
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #0366d6;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.profile-right {
+  width: 100%;
+}
+
+.profile-bio {
+  margin: 8px 0 14px 0;
+  color: #333;
+}
+
+.skills-list,
+.projects-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 18px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-list li {
+  background: #f1f5f9;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.projects-list li a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .profile-main {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .profile-left {
+    width: 260px;
+    flex-shrink: 0;
+    align-items: center;
+  }
+
+  .profile-right {
+    padding-left: 22px;
+  }
+}
+
+/* New site header / hero styles to match the attached design */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 22px;
+  background: #0f1724; /* very dark blue */
+  color: #dbeafe;
+  border-radius: 8px 8px 0 0;
+}
+
+.site-header .brand {
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.site-header .nav-links {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.hero {
+  position: relative;
+  margin-top: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0b1320 0%, #1b2a44 60%);
+  color: #e6eef8;
+}
+
+.hero-bg {
+  height: 180px;
+  background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1400&q=60");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.45);
+}
+
+.hero-content {
+  position: relative;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  margin: 8px 0 6px 0;
+  font-size: 20px;
+  color: #fff;
+}
+
+.hero p.lead {
+  max-width: 720px;
+  color: rgba(230, 238, 248, 0.9);
+  margin: 6px 12px 18px 12px;
+}
+
+/* Avatar overlap */
+.hero-avatar-wrap {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -36px; /* reduce overlap so avatar is less 'half-out' */
+}
+
+.hero-avatar {
+  border-radius: 50%;
+  width: 112px;
+  height: 112px;
+  border: 6px solid #0b1320;
+  object-fit: cover;
+}
+
+.content-section {
+  padding: 84px 18px 18px; /* leave space for avatar overlap */
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.post-card {
+  display: flex;
+  gap: 12px;
+  background: #0f1724;
+  color: #dbeafe;
+  padding: 12px;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.post-thumb {
+  width: 96px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.post-info h4 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+}
+
+.post-info p {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(219, 234, 254, 0.8);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    border-radius: 10px;
+  }
+  .posts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-bg {
+    height: 240px;
+  }
+  .hero-avatar {
+    width: 140px;
+    height: 140px;
+    bottom: -70px;
+  .hero-avatar { width: 140px; height: 140px; bottom: -56px; }
+  .content-section { padding-top: 90px; }
+    padding-top: 110px;
+  }
+}
