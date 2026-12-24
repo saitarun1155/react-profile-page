@@ -1,16 +1,67 @@
-# React + Vite
+# Sai Tarun (Developer)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive developer portfolio built with React, Vite, Material UI, and Redux Toolkit. It presents professional experience, internship, technical skills, achievements, certifications, and education in a responsive two-column layout. On desktop, the profile/navigation panel stays on the left while the resume sections scroll; on smaller screens, the layout stacks vertically.
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19 and Vite
+- Material UI and MUI Icons, with Emotion styling
+- Redux Toolkit and React Redux
+- Responsive layout with CSS and MUI system styles
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Requirements
 
-## Expanding the ESLint configuration
+- Node.js 20.19+ or 22.12+ (required by Vite 8)
+- npm
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Install and run
+
+```sh
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+## Available scripts
+
+| Command           | Description                                           |
+| ----------------- | ----------------------------------------------------- |
+| `npm run dev`     | Start the Vite development server.                    |
+| `npm run build`   | Create the production build in `dist/`.               |
+| `npm run preview` | Serve the production build locally for a final check. |
+
+## Project structure
+
+```text
+src/
+├── App.jsx                      # Responsive page layout
+├── main.jsx                     # React, Redux, and MUI providers
+├── profile.js                   # Portfolio content and profile data
+├── theme.js                     # MUI theme and global styles
+├── components/
+│   ├── PortfolioHeader.jsx      # Profile panel and section navigation
+│   └── sections/                # Resume sections and shared components
+└── store/                       # Redux Toolkit state and reducer
+```
+
+## Updating portfolio content
+
+Edit `src/profile.js` to change the profile, contact details, summary, work experience, internship, skills, achievements, certifications, or education. The React components read this data from the Redux store.
+
+The browser-tab title is set to **Sai Tarun (Developer)** in both `index.html` and `src/App.jsx`. The custom SVG tab icon is at `public/favicon.svg`.
+
+## Production build
+
+```sh
+npm run build
+npm run preview
+```
+
+Vite writes the deployable static site to `dist/`.
+
+## Deployment
+
+Deploy the contents of `dist/` to any static host that supports single-page applications, such as GitHub Pages, Netlify, or Vercel. For GitHub Pages, configure the repository to deploy with GitHub Actions and ensure the Vite `base` option in `vite.config.js` matches the repository path when deploying to a project site.
