@@ -64,4 +64,14 @@ Vite writes the deployable static site to `dist/`.
 
 ## Deployment
 
-Deploy the contents of `dist/` to any static host that supports single-page applications, such as GitHub Pages, Netlify, or Vercel. For GitHub Pages, configure the repository to deploy with GitHub Actions and ensure the Vite `base` option in `vite.config.js` matches the repository path when deploying to a project site.
+This project is already configured to deploy to **GitHub Pages** using GitHub Actions, so no Azure account or server is needed. The repository is connected to `saitarun1155/react-profile-page`, and the workflow publishes the site whenever changes are pushed to `main`.
+
+### One-time GitHub Pages setup
+
+1. Open the repository on GitHub: [github.com/saitarun1155/react-profile-page](https://github.com/saitarun1155/react-profile-page).
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **GitHub Actions** as the source.
+4. Push or merge a commit to the `main` branch. The workflow in `.github/workflows/deploy.yml` installs dependencies, builds the app, and publishes `dist/`.
+5. Check the repository’s **Actions** tab. When **Deploy to GitHub Pages** finishes successfully, open **Settings → Pages** to find the published URL. For this repository, it should be `https://saitarun1155.github.io/react-profile-page/`.
+
+You can also start a deployment manually from **Actions → Deploy to GitHub Pages → Run workflow**. GitHub Pages is free for public repositories. The Vite base path is configured as `./` in `vite.config.js` for project-site assets.
